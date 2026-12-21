@@ -32,7 +32,7 @@ The R script performs the following analyses:
 
 ## Files
 
-- `analysis.R` – R script containing the statistical analysis and figure generation.
+- `fake_review.R` – R script containing the statistical analysis and figure generation.
 - `README.md` – Description of the project and instructions for running the analysis.
 
 The script generates four figures:
