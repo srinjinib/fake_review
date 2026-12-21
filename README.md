@@ -50,7 +50,7 @@ The analysis uses base R functions and does not require additional packages.
 
 1. Download or clone this repository.
 2. Place the dataset file `public_reviews_dataset_cleaned.csv` in the working directory.
-3. Open `analysis.R` in R or RStudio.
+3. Open `fake_review.R` in R or RStudio.
 4. Set the working directory to the folder containing the dataset, or modify the file-loading command accordingly.
 5. Run the script.
 
