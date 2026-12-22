@@ -56,12 +56,11 @@ The analysis uses base R functions and does not require additional packages.
 
 The four figures will be saved as PNG files in the working directory.
 
-## Notes
-
-The two products used in the product comparison are identified in the script by their original Amazon ASINs. The labels Product A and Product B are used in the article for presentation.
-
-The analysis identifies statistical associations and unusual rating patterns; it does not independently establish whether a particular review is fraudulent.
-
 ## Data Source
 
 Hollenbeck, B. (2026). *Fake reviews data*. GitHub.
+
+## Author
+
+**Srinjini Bandyopadhyay**  
+B.Sc. Statistics, St. Xavier's College (Autonomous), Kolkata.
